@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Trump Replacer",
+  "version": "1.1",
+  "description": "Korvaa Trump-sanat ja kuvat valituilla sivustoilla.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.hs.fi/*",
+        "*://*.yle.fi/*",
+        "*://*.is.fi/*",
+        "*://*.iltalehti.fi/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    "replacement.jpg"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "trump-replacer@oma-domain.fi",
+      "data_collection_permissions": {
+        "required": ["none"],
+        "collects_personal_data": false,
+        "collects_anonymous_data": false
+      }
+    }
+  }
+}
